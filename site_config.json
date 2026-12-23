@@ -1,0 +1,14 @@
+{
+  "repo": "nrenterprisees-seo-blogs",
+  "cron": "19 2 * * *",
+  "brand": "N.R. Enterprises",
+  "subtitle": "Medicine Information & Pharmacy Product Guides in Nepal",
+  "site_url": "https://www.nrenterprisees.org/",
+  "sitemap_url": "https://www.nrenterprisees.org/sitemap.xml",
+  "url_filter": "/product/",
+  "niche_type": "pharma",
+  "location": "Lahan-10, Siraha, Nepal (DDA Reg: 3740411070957, PAN: 623668283)",
+  "delivery_note": "Authorized pharmacy supply and verified pharmaceutical product inquiries across Nepal.",
+  "disclaimer": "Educational information only. Never start, stop, or adjust prescription medicines without consulting a licensed doctor or pharmacist.",
+  "count_per_day": 5
+}

@@ -1,35 +1,30 @@
-# NR Enterprises — Medicine Safety, Storage & Pharmaceutical Information Guides in Nepal
+# N.R. Enterprises — Medicine Information & Pharmacy Product Guides in Nepal
 
 Official Website: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)**
 
-This open documentation repository hosts structured, Nepal-focused guides, comparison tables, FAQs, and JSON-LD schema resources built from real search insights for **NR Enterprises**.
+Automated daily SEO content & product guide repository for **N.R. Enterprises** — publishing **5 real product guides + 1 pillar SEO blog every day at 8:00 AM Nepal Time**.
 
 ---
 
-## Published SEO Guides (`blogs/`)
+## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
 
-| Guide Title | Primary Topic | Read Guide |
-|---|---|---|
-| **How to Store Medicines & Antiseptic Solutions Properly at Home in Nepal** | `how to store medicines properly at home nepal` | [Read Markdown](./blogs/how-to-store-and-verify-authentic-medicines-in-nepal.md) |
-| **Understanding Prescription Medicines in Nepal: Patient Safety, Labels & FAQ Guide** | `prescription medicines safety guide nepal` | [Read Markdown](./blogs/understanding-common-prescription-medicines-safety-guide-nepal.md) |
-
----
-
-## Upcoming Content Roadmap
-
-See [`BLOG_ROADMAP.md`](./BLOG_ROADMAP.md) and [`blog_queue.json`](./blog_queue.json) for the full prioritized content plan.
-
-| # | Target Topic | Official Resource Page |
-|---:|---|---|
-| 1 | `triad 10` | [https://www.nrenterprisees.org/product/triad-10](https://www.nrenterprisees.org/product/triad-10) |
-| 2 | `arcetrin` | [https://www.nrenterprisees.org/product/arcetrin](https://www.nrenterprisees.org/product/arcetrin) |
-| 3 | `lipitop` | [https://www.nrenterprisees.org/product/lipitop-20-mg](https://www.nrenterprisees.org/product/lipitop-20-mg) |
-| 4 | `lucast plus` | [https://www.nrenterprisees.org/product/lucast-plus](https://www.nrenterprisees.org/product/lucast-plus) |
-| 5 | `lipitop 10` | [https://www.nrenterprisees.org/product/lipitop-10-mg](https://www.nrenterprisees.org/product/lipitop-10-mg) |
-| 6 | `fluclass 500` | [https://www.nrenterprisees.org/product/fluclass-500](https://www.nrenterprisees.org/product/fluclass-500) |
-| 7 | `peridox` | [https://www.nrenterprisees.org/product/peridox](https://www.nrenterprisees.org/product/peridox) |
-| 8 | `aryadine` | [https://www.nrenterprisees.org/product/aryadine-5-solution-100ml](https://www.nrenterprisees.org/product/aryadine-5-solution-100ml) |
+| Date | Product | Price in Nepal | Guide | Official Page |
+|---|---|---|---|---|
+| 2026-12-23 | **Paracetamol 500 Mg Tablets** | Check live price on website | [Read Guide](./products/paracetamol-500-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets) |
+| 2026-12-23 | **Pantoprazole 40 Mg Tablets** | Check live price on website | [Read Guide](./products/pantoprazole-40-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets) |
+| 2026-12-23 | **Ibuprofen 400 Mg Tablets** | Check live price on website | [Read Guide](./products/ibuprofen-400-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets) |
+| 2026-12-23 | **Cetirizine 10 Mg Tablets** | Check live price on website | [Read Guide](./products/cetirizine-10-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets) |
+| 2026-12-23 | **Amoxicillin 500 Mg Capsules** | Check live price on website | [Read Guide](./products/amoxicillin-500-mg-capsules.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules) |
 
 ---
 
-Visit **[NR Enterprises](https://www.nrenterprisees.org/)** for official product details, updated services, and direct inquiries.
+## Pillar Buying Guides & Blogs (2 live in `blogs/`)
+
+| Date | Guide Title | Primary Keyword | Read |
+|---|---|---|---|
+| 2026-12-22 | **How to Store Medicines & Antiseptic Solutions Properly at Home in Nepal** | `how to store medicines properly at home nepal` | [Read Guide](./blogs/how-to-store-and-verify-authentic-medicines-in-nepal.md) |
+|  | **Understanding Prescription Medicines in Nepal: Patient Safety, Labels & FAQ Guide** | `prescription medicines safety guide nepal` | [Read Guide](./blogs/understanding-common-prescription-medicines-safety-guide-nepal.md) |
+
+---
+
+Visit **[N.R. Enterprises](https://www.nrenterprisees.org/)** for live inventory, verified Nepal pricing, and direct inquiries.

@@ -1,0 +1,41 @@
+{
+  "published_urls": [
+    "https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets",
+    "https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets",
+    "https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules",
+    "https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets",
+    "https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "name": "Paracetamol 500 Mg Tablets",
+      "file": "products/paracetamol-500-mg-tablets.md",
+      "url": "https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Cetirizine 10 Mg Tablets",
+      "file": "products/cetirizine-10-mg-tablets.md",
+      "url": "https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Amoxicillin 500 Mg Capsules",
+      "file": "products/amoxicillin-500-mg-capsules.md",
+      "url": "https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Pantoprazole 40 Mg Tablets",
+      "file": "products/pantoprazole-40-mg-tablets.md",
+      "url": "https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Ibuprofen 400 Mg Tablets",
+      "file": "products/ibuprofen-400-mg-tablets.md",
+      "url": "https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets"
+    }
+  ]
+}
