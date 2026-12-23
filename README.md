@@ -6,22 +6,28 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (10 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-23 | **Penisol Vk** | Check live price on website | [Read Guide](./products/penisol-vk.md) | [Order / View ↗](https://www.nrenterprisees.org/product/penisol-vk) |
 | 2026-12-23 | **Paracetamol 500 Mg Tablets** | Check live price on website | [Read Guide](./products/paracetamol-500-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets) |
 | 2026-12-23 | **Pantoprazole 40 Mg Tablets** | Check live price on website | [Read Guide](./products/pantoprazole-40-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets) |
+| 2026-12-23 | **Oflobact 400** | Check live price on website | [Read Guide](./products/oflobact-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/oflobact-400) |
 | 2026-12-23 | **Ibuprofen 400 Mg Tablets** | Check live price on website | [Read Guide](./products/ibuprofen-400-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets) |
+| 2026-12-23 | **Curexon 500 Mg** | Check live price on website | [Read Guide](./products/curexon-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/curexon-500-mg) |
 | 2026-12-23 | **Cetirizine 10 Mg Tablets** | Check live price on website | [Read Guide](./products/cetirizine-10-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets) |
+| 2026-12-23 | **Azoran 50 Mg** | Check live price on website | [Read Guide](./products/azoran-50-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/azoran-50-mg) |
+| 2026-12-23 | **Aziback 500 Mg** | Check live price on website | [Read Guide](./products/aziback-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/aziback-500-mg) |
 | 2026-12-23 | **Amoxicillin 500 Mg Capsules** | Check live price on website | [Read Guide](./products/amoxicillin-500-mg-capsules.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules) |
 
 ---
 
-## Pillar Buying Guides & Blogs (2 live in `blogs/`)
+## Pillar Buying Guides & Blogs (3 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-23 | **Triad 10: Uses, Key Information, Storage & Safety Guide in Nepal** | `triad 10` | [Read Guide](./blogs/triad-10.md) |
 | 2026-12-22 | **How to Store Medicines & Antiseptic Solutions Properly at Home in Nepal** | `how to store medicines properly at home nepal` | [Read Guide](./blogs/how-to-store-and-verify-authentic-medicines-in-nepal.md) |
 |  | **Understanding Prescription Medicines in Nepal: Patient Safety, Labels & FAQ Guide** | `prescription medicines safety guide nepal` | [Read Guide](./blogs/understanding-common-prescription-medicines-safety-guide-nepal.md) |
 

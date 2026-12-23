@@ -4,7 +4,12 @@
     "https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets",
     "https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules",
     "https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets",
-    "https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets"
+    "https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets",
+    "https://www.nrenterprisees.org/product/oflobact-400",
+    "https://www.nrenterprisees.org/product/curexon-500-mg",
+    "https://www.nrenterprisees.org/product/azoran-50-mg",
+    "https://www.nrenterprisees.org/product/penisol-vk",
+    "https://www.nrenterprisees.org/product/aziback-500-mg"
   ],
   "history": [
     {
@@ -36,6 +41,36 @@
       "name": "Ibuprofen 400 Mg Tablets",
       "file": "products/ibuprofen-400-mg-tablets.md",
       "url": "https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Oflobact 400",
+      "file": "products/oflobact-400.md",
+      "url": "https://www.nrenterprisees.org/product/oflobact-400"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Curexon 500 Mg",
+      "file": "products/curexon-500-mg.md",
+      "url": "https://www.nrenterprisees.org/product/curexon-500-mg"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Azoran 50 Mg",
+      "file": "products/azoran-50-mg.md",
+      "url": "https://www.nrenterprisees.org/product/azoran-50-mg"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Penisol Vk",
+      "file": "products/penisol-vk.md",
+      "url": "https://www.nrenterprisees.org/product/penisol-vk"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Aziback 500 Mg",
+      "file": "products/aziback-500-mg.md",
+      "url": "https://www.nrenterprisees.org/product/aziback-500-mg"
     }
   ]
 }
