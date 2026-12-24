@@ -9,7 +9,12 @@
     "https://www.nrenterprisees.org/product/curexon-500-mg",
     "https://www.nrenterprisees.org/product/azoran-50-mg",
     "https://www.nrenterprisees.org/product/penisol-vk",
-    "https://www.nrenterprisees.org/product/aziback-500-mg"
+    "https://www.nrenterprisees.org/product/aziback-500-mg",
+    "https://www.nrenterprisees.org/product/flontin-500-mg",
+    "https://www.nrenterprisees.org/product/cicin-500",
+    "https://www.nrenterprisees.org/product/supramox-cv-625",
+    "https://www.nrenterprisees.org/product/ciprobid-500",
+    "https://www.nrenterprisees.org/product/fluc-am"
   ],
   "history": [
     {
@@ -71,6 +76,36 @@
       "name": "Aziback 500 Mg",
       "file": "products/aziback-500-mg.md",
       "url": "https://www.nrenterprisees.org/product/aziback-500-mg"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Flontin 500 Mg",
+      "file": "products/flontin-500-mg.md",
+      "url": "https://www.nrenterprisees.org/product/flontin-500-mg"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Cicin 500",
+      "file": "products/cicin-500.md",
+      "url": "https://www.nrenterprisees.org/product/cicin-500"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Supramox Cv 625",
+      "file": "products/supramox-cv-625.md",
+      "url": "https://www.nrenterprisees.org/product/supramox-cv-625"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Ciprobid 500",
+      "file": "products/ciprobid-500.md",
+      "url": "https://www.nrenterprisees.org/product/ciprobid-500"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Fluc Am",
+      "file": "products/fluc-am.md",
+      "url": "https://www.nrenterprisees.org/product/fluc-am"
     }
   ]
 }

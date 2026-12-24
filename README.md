@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (10 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (15 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-24 | **Supramox Cv 625** | Check live price on website | [Read Guide](./products/supramox-cv-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/supramox-cv-625) |
+| 2026-12-24 | **Fluc Am** | Check live price on website | [Read Guide](./products/fluc-am.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fluc-am) |
+| 2026-12-24 | **Flontin 500 Mg** | Check live price on website | [Read Guide](./products/flontin-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/flontin-500-mg) |
+| 2026-12-24 | **Ciprobid 500** | Check live price on website | [Read Guide](./products/ciprobid-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/ciprobid-500) |
+| 2026-12-24 | **Cicin 500** | Check live price on website | [Read Guide](./products/cicin-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/cicin-500) |
 | 2026-12-23 | **Penisol Vk** | Check live price on website | [Read Guide](./products/penisol-vk.md) | [Order / View ↗](https://www.nrenterprisees.org/product/penisol-vk) |
 | 2026-12-23 | **Paracetamol 500 Mg Tablets** | Check live price on website | [Read Guide](./products/paracetamol-500-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets) |
 | 2026-12-23 | **Pantoprazole 40 Mg Tablets** | Check live price on website | [Read Guide](./products/pantoprazole-40-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets) |
@@ -23,10 +28,11 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Pillar Buying Guides & Blogs (3 live in `blogs/`)
+## Pillar Buying Guides & Blogs (4 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-24 | **Arcetrin: Uses, Key Information, Storage & Safety Guide in Nepal** | `arcetrin` | [Read Guide](./blogs/arcetrin.md) |
 | 2026-12-23 | **Triad 10: Uses, Key Information, Storage & Safety Guide in Nepal** | `triad 10` | [Read Guide](./blogs/triad-10.md) |
 | 2026-12-22 | **How to Store Medicines & Antiseptic Solutions Properly at Home in Nepal** | `how to store medicines properly at home nepal` | [Read Guide](./blogs/how-to-store-and-verify-authentic-medicines-in-nepal.md) |
 |  | **Understanding Prescription Medicines in Nepal: Patient Safety, Labels & FAQ Guide** | `prescription medicines safety guide nepal` | [Read Guide](./blogs/understanding-common-prescription-medicines-safety-guide-nepal.md) |

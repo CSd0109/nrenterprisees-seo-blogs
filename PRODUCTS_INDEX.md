@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (10 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (15 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-24 | **Supramox Cv 625** | Check live price on website | [Read Guide](./products/supramox-cv-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/supramox-cv-625) |
+| 2026-12-24 | **Fluc Am** | Check live price on website | [Read Guide](./products/fluc-am.md) | [View Product ↗](https://www.nrenterprisees.org/product/fluc-am) |
+| 2026-12-24 | **Flontin 500 Mg** | Check live price on website | [Read Guide](./products/flontin-500-mg.md) | [View Product ↗](https://www.nrenterprisees.org/product/flontin-500-mg) |
+| 2026-12-24 | **Ciprobid 500** | Check live price on website | [Read Guide](./products/ciprobid-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/ciprobid-500) |
+| 2026-12-24 | **Cicin 500** | Check live price on website | [Read Guide](./products/cicin-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/cicin-500) |
 | 2026-12-23 | **Penisol Vk** | Check live price on website | [Read Guide](./products/penisol-vk.md) | [View Product ↗](https://www.nrenterprisees.org/product/penisol-vk) |
 | 2026-12-23 | **Paracetamol 500 Mg Tablets** | Check live price on website | [Read Guide](./products/paracetamol-500-mg-tablets.md) | [View Product ↗](https://www.nrenterprisees.org/product/paracetamol-500-mg-tablets) |
 | 2026-12-23 | **Pantoprazole 40 Mg Tablets** | Check live price on website | [Read Guide](./products/pantoprazole-40-mg-tablets.md) | [View Product ↗](https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets) |
