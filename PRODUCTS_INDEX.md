@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (15 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (20 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-25 | **Optra 200** | Check live price on website | [Read Guide](./products/optra-200.md) | [View Product ↗](https://www.nrenterprisees.org/product/optra-200) |
+| 2026-12-25 | **Fluclass 500** | Check live price on website | [Read Guide](./products/fluclass-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/fluclass-500) |
+| 2026-12-25 | **Enclave 625** | Check live price on website | [Read Guide](./products/enclave-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/enclave-625-1631001948) |
+| 2026-12-25 | **Dalacin C** | Check live price on website | [Read Guide](./products/dalacin-c.md) | [View Product ↗](https://www.nrenterprisees.org/product/dalacin-c) |
+| 2026-12-25 | **Amcef 200** | Check live price on website | [Read Guide](./products/amcef-200.md) | [View Product ↗](https://www.nrenterprisees.org/product/amcef-200) |
 | 2026-12-24 | **Supramox Cv 625** | Check live price on website | [Read Guide](./products/supramox-cv-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/supramox-cv-625) |
 | 2026-12-24 | **Fluc Am** | Check live price on website | [Read Guide](./products/fluc-am.md) | [View Product ↗](https://www.nrenterprisees.org/product/fluc-am) |
 | 2026-12-24 | **Flontin 500 Mg** | Check live price on website | [Read Guide](./products/flontin-500-mg.md) | [View Product ↗](https://www.nrenterprisees.org/product/flontin-500-mg) |

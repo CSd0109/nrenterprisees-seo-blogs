@@ -14,7 +14,12 @@
     "https://www.nrenterprisees.org/product/cicin-500",
     "https://www.nrenterprisees.org/product/supramox-cv-625",
     "https://www.nrenterprisees.org/product/ciprobid-500",
-    "https://www.nrenterprisees.org/product/fluc-am"
+    "https://www.nrenterprisees.org/product/fluc-am",
+    "https://www.nrenterprisees.org/product/fluclass-500",
+    "https://www.nrenterprisees.org/product/enclave-625-1631001948",
+    "https://www.nrenterprisees.org/product/amcef-200",
+    "https://www.nrenterprisees.org/product/optra-200",
+    "https://www.nrenterprisees.org/product/dalacin-c"
   ],
   "history": [
     {
@@ -106,6 +111,36 @@
       "name": "Fluc Am",
       "file": "products/fluc-am.md",
       "url": "https://www.nrenterprisees.org/product/fluc-am"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Fluclass 500",
+      "file": "products/fluclass-500.md",
+      "url": "https://www.nrenterprisees.org/product/fluclass-500"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Enclave 625",
+      "file": "products/enclave-625.md",
+      "url": "https://www.nrenterprisees.org/product/enclave-625-1631001948"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Amcef 200",
+      "file": "products/amcef-200.md",
+      "url": "https://www.nrenterprisees.org/product/amcef-200"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Optra 200",
+      "file": "products/optra-200.md",
+      "url": "https://www.nrenterprisees.org/product/optra-200"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Dalacin C",
+      "file": "products/dalacin-c.md",
+      "url": "https://www.nrenterprisees.org/product/dalacin-c"
     }
   ]
 }

@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (15 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (20 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-25 | **Optra 200** | Check live price on website | [Read Guide](./products/optra-200.md) | [Order / View ↗](https://www.nrenterprisees.org/product/optra-200) |
+| 2026-12-25 | **Fluclass 500** | Check live price on website | [Read Guide](./products/fluclass-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fluclass-500) |
+| 2026-12-25 | **Enclave 625** | Check live price on website | [Read Guide](./products/enclave-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/enclave-625-1631001948) |
+| 2026-12-25 | **Dalacin C** | Check live price on website | [Read Guide](./products/dalacin-c.md) | [Order / View ↗](https://www.nrenterprisees.org/product/dalacin-c) |
+| 2026-12-25 | **Amcef 200** | Check live price on website | [Read Guide](./products/amcef-200.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amcef-200) |
 | 2026-12-24 | **Supramox Cv 625** | Check live price on website | [Read Guide](./products/supramox-cv-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/supramox-cv-625) |
 | 2026-12-24 | **Fluc Am** | Check live price on website | [Read Guide](./products/fluc-am.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fluc-am) |
 | 2026-12-24 | **Flontin 500 Mg** | Check live price on website | [Read Guide](./products/flontin-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/flontin-500-mg) |
@@ -28,10 +33,11 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Pillar Buying Guides & Blogs (4 live in `blogs/`)
+## Pillar Buying Guides & Blogs (5 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-25 | **Lipitop: Uses, Key Information, Storage & Safety Guide in Nepal** | `lipitop` | [Read Guide](./blogs/lipitop.md) |
 | 2026-12-24 | **Arcetrin: Uses, Key Information, Storage & Safety Guide in Nepal** | `arcetrin` | [Read Guide](./blogs/arcetrin.md) |
 | 2026-12-23 | **Triad 10: Uses, Key Information, Storage & Safety Guide in Nepal** | `triad 10` | [Read Guide](./blogs/triad-10.md) |
 | 2026-12-22 | **How to Store Medicines & Antiseptic Solutions Properly at Home in Nepal** | `how to store medicines properly at home nepal` | [Read Guide](./blogs/how-to-store-and-verify-authentic-medicines-in-nepal.md) |
