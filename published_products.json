@@ -19,7 +19,12 @@
     "https://www.nrenterprisees.org/product/enclave-625-1631001948",
     "https://www.nrenterprisees.org/product/amcef-200",
     "https://www.nrenterprisees.org/product/optra-200",
-    "https://www.nrenterprisees.org/product/dalacin-c"
+    "https://www.nrenterprisees.org/product/dalacin-c",
+    "https://www.nrenterprisees.org/product/phenocin-vk",
+    "https://www.nrenterprisees.org/product/mega-cv-625",
+    "https://www.nrenterprisees.org/product/azirox-500",
+    "https://www.nrenterprisees.org/product/exod-400",
+    "https://www.nrenterprisees.org/product/fixim-400"
   ],
   "history": [
     {
@@ -141,6 +146,36 @@
       "name": "Dalacin C",
       "file": "products/dalacin-c.md",
       "url": "https://www.nrenterprisees.org/product/dalacin-c"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Phenocin Vk",
+      "file": "products/phenocin-vk.md",
+      "url": "https://www.nrenterprisees.org/product/phenocin-vk"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Mega Cv 625",
+      "file": "products/mega-cv-625.md",
+      "url": "https://www.nrenterprisees.org/product/mega-cv-625"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Azirox 500",
+      "file": "products/azirox-500.md",
+      "url": "https://www.nrenterprisees.org/product/azirox-500"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Exod 400",
+      "file": "products/exod-400.md",
+      "url": "https://www.nrenterprisees.org/product/exod-400"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Fixim 400",
+      "file": "products/fixim-400.md",
+      "url": "https://www.nrenterprisees.org/product/fixim-400"
     }
   ]
 }

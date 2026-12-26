@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (20 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (25 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-26 | **Phenocin Vk** | Check live price on website | [Read Guide](./products/phenocin-vk.md) | [Order / View ↗](https://www.nrenterprisees.org/product/phenocin-vk) |
+| 2026-12-26 | **Mega Cv 625** | Check live price on website | [Read Guide](./products/mega-cv-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/mega-cv-625) |
+| 2026-12-26 | **Fixim 400** | Check live price on website | [Read Guide](./products/fixim-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fixim-400) |
+| 2026-12-26 | **Exod 400** | Check live price on website | [Read Guide](./products/exod-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/exod-400) |
+| 2026-12-26 | **Azirox 500** | Check live price on website | [Read Guide](./products/azirox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/azirox-500) |
 | 2026-12-25 | **Optra 200** | Check live price on website | [Read Guide](./products/optra-200.md) | [Order / View ↗](https://www.nrenterprisees.org/product/optra-200) |
 | 2026-12-25 | **Fluclass 500** | Check live price on website | [Read Guide](./products/fluclass-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fluclass-500) |
 | 2026-12-25 | **Enclave 625** | Check live price on website | [Read Guide](./products/enclave-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/enclave-625-1631001948) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 | 2026-12-23 | **Pantoprazole 40 Mg Tablets** | Check live price on website | [Read Guide](./products/pantoprazole-40-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/pantoprazole-40-mg-tablets) |
 | 2026-12-23 | **Oflobact 400** | Check live price on website | [Read Guide](./products/oflobact-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/oflobact-400) |
 | 2026-12-23 | **Ibuprofen 400 Mg Tablets** | Check live price on website | [Read Guide](./products/ibuprofen-400-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/ibuprofen-400-mg-tablets) |
-| 2026-12-23 | **Curexon 500 Mg** | Check live price on website | [Read Guide](./products/curexon-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/curexon-500-mg) |
-| 2026-12-23 | **Cetirizine 10 Mg Tablets** | Check live price on website | [Read Guide](./products/cetirizine-10-mg-tablets.md) | [Order / View ↗](https://www.nrenterprisees.org/product/cetirizine-10-mg-tablets) |
-| 2026-12-23 | **Azoran 50 Mg** | Check live price on website | [Read Guide](./products/azoran-50-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/azoran-50-mg) |
-| 2026-12-23 | **Aziback 500 Mg** | Check live price on website | [Read Guide](./products/aziback-500-mg.md) | [Order / View ↗](https://www.nrenterprisees.org/product/aziback-500-mg) |
-| 2026-12-23 | **Amoxicillin 500 Mg Capsules** | Check live price on website | [Read Guide](./products/amoxicillin-500-mg-capsules.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amoxicillin-500-mg-capsules) |
 
 ---
 
-## Pillar Buying Guides & Blogs (5 live in `blogs/`)
+## Pillar Buying Guides & Blogs (6 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-26 | **Lucast Plus: Uses, Key Information, Storage & Safety Guide in Nepal** | `lucast plus` | [Read Guide](./blogs/lucast-plus.md) |
 | 2026-12-25 | **Lipitop: Uses, Key Information, Storage & Safety Guide in Nepal** | `lipitop` | [Read Guide](./blogs/lipitop.md) |
 | 2026-12-24 | **Arcetrin: Uses, Key Information, Storage & Safety Guide in Nepal** | `arcetrin` | [Read Guide](./blogs/arcetrin.md) |
 | 2026-12-23 | **Triad 10: Uses, Key Information, Storage & Safety Guide in Nepal** | `triad 10` | [Read Guide](./blogs/triad-10.md) |

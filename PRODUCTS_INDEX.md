@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (20 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (25 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-26 | **Phenocin Vk** | Check live price on website | [Read Guide](./products/phenocin-vk.md) | [View Product ↗](https://www.nrenterprisees.org/product/phenocin-vk) |
+| 2026-12-26 | **Mega Cv 625** | Check live price on website | [Read Guide](./products/mega-cv-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/mega-cv-625) |
+| 2026-12-26 | **Fixim 400** | Check live price on website | [Read Guide](./products/fixim-400.md) | [View Product ↗](https://www.nrenterprisees.org/product/fixim-400) |
+| 2026-12-26 | **Exod 400** | Check live price on website | [Read Guide](./products/exod-400.md) | [View Product ↗](https://www.nrenterprisees.org/product/exod-400) |
+| 2026-12-26 | **Azirox 500** | Check live price on website | [Read Guide](./products/azirox-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/azirox-500) |
 | 2026-12-25 | **Optra 200** | Check live price on website | [Read Guide](./products/optra-200.md) | [View Product ↗](https://www.nrenterprisees.org/product/optra-200) |
 | 2026-12-25 | **Fluclass 500** | Check live price on website | [Read Guide](./products/fluclass-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/fluclass-500) |
 | 2026-12-25 | **Enclave 625** | Check live price on website | [Read Guide](./products/enclave-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/enclave-625-1631001948) |
