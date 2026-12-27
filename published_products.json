@@ -24,7 +24,12 @@
     "https://www.nrenterprisees.org/product/mega-cv-625",
     "https://www.nrenterprisees.org/product/azirox-500",
     "https://www.nrenterprisees.org/product/exod-400",
-    "https://www.nrenterprisees.org/product/fixim-400"
+    "https://www.nrenterprisees.org/product/fixim-400",
+    "https://www.nrenterprisees.org/product/hemak",
+    "https://www.nrenterprisees.org/product/indclav-625",
+    "https://www.nrenterprisees.org/product/azitech-250",
+    "https://www.nrenterprisees.org/product/supramox-500",
+    "https://www.nrenterprisees.org/product/leflacin-500"
   ],
   "history": [
     {
@@ -176,6 +181,36 @@
       "name": "Fixim 400",
       "file": "products/fixim-400.md",
       "url": "https://www.nrenterprisees.org/product/fixim-400"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Hemak",
+      "file": "products/hemak.md",
+      "url": "https://www.nrenterprisees.org/product/hemak"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Indclav 625",
+      "file": "products/indclav-625.md",
+      "url": "https://www.nrenterprisees.org/product/indclav-625"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Azitech 250",
+      "file": "products/azitech-250.md",
+      "url": "https://www.nrenterprisees.org/product/azitech-250"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Supramox 500",
+      "file": "products/supramox-500.md",
+      "url": "https://www.nrenterprisees.org/product/supramox-500"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Leflacin 500",
+      "file": "products/leflacin-500.md",
+      "url": "https://www.nrenterprisees.org/product/leflacin-500"
     }
   ]
 }

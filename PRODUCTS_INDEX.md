@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (25 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (30 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-27 | **Supramox 500** | Check live price on website | [Read Guide](./products/supramox-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/supramox-500) |
+| 2026-12-27 | **Leflacin 500** | Check live price on website | [Read Guide](./products/leflacin-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/leflacin-500) |
+| 2026-12-27 | **Indclav 625** | Check live price on website | [Read Guide](./products/indclav-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/indclav-625) |
+| 2026-12-27 | **Hemak** | Check live price on website | [Read Guide](./products/hemak.md) | [View Product ↗](https://www.nrenterprisees.org/product/hemak) |
+| 2026-12-27 | **Azitech 250** | Check live price on website | [Read Guide](./products/azitech-250.md) | [View Product ↗](https://www.nrenterprisees.org/product/azitech-250) |
 | 2026-12-26 | **Phenocin Vk** | Check live price on website | [Read Guide](./products/phenocin-vk.md) | [View Product ↗](https://www.nrenterprisees.org/product/phenocin-vk) |
 | 2026-12-26 | **Mega Cv 625** | Check live price on website | [Read Guide](./products/mega-cv-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/mega-cv-625) |
 | 2026-12-26 | **Fixim 400** | Check live price on website | [Read Guide](./products/fixim-400.md) | [View Product ↗](https://www.nrenterprisees.org/product/fixim-400) |
