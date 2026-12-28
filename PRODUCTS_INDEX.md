@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (30 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (35 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-28 | **Turbocef 500** | Check live price on website | [Read Guide](./products/turbocef-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/turbocef-500) |
+| 2026-12-28 | **Peridox** | Check live price on website | [Read Guide](./products/peridox.md) | [View Product ↗](https://www.nrenterprisees.org/product/peridox) |
+| 2026-12-28 | **Nemox 500** | Check live price on website | [Read Guide](./products/nemox-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/nemox-500-1765621294) |
+| 2026-12-28 | **Megapen Kids Tablet** | Check live price on website | [Read Guide](./products/megapen-kids-tablet.md) | [View Product ↗](https://www.nrenterprisees.org/product/megapen-kids-tablet) |
+| 2026-12-28 | **Amx Cv 625** | Check live price on website | [Read Guide](./products/amx-cv-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/amx-cv-625) |
 | 2026-12-27 | **Supramox 500** | Check live price on website | [Read Guide](./products/supramox-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/supramox-500) |
 | 2026-12-27 | **Leflacin 500** | Check live price on website | [Read Guide](./products/leflacin-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/leflacin-500) |
 | 2026-12-27 | **Indclav 625** | Check live price on website | [Read Guide](./products/indclav-625.md) | [View Product ↗](https://www.nrenterprisees.org/product/indclav-625) |
