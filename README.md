@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (35 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (40 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-29 | **Tusq Dx 100 Ml** | Check live price on website | [Read Guide](./products/tusq-dx-100-ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/tusq-dx-100-ml) |
+| 2026-12-29 | **Nowax Ear Drop** | Check live price on website | [Read Guide](./products/nowax-ear-drop.md) | [Order / View ↗](https://www.nrenterprisees.org/product/nowax-ear-drop) |
+| 2026-12-29 | **Brica Bm 100 Ml** | Check live price on website | [Read Guide](./products/brica-bm-100-ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/brica-bm-100-ml) |
+| 2026-12-29 | **Aza 500** | Check live price on website | [Read Guide](./products/aza-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/aza-500) |
+| 2026-12-29 | **Amcef 400 Dt** | Check live price on website | [Read Guide](./products/amcef-400-dt.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amcef-400-dt) |
 | 2026-12-28 | **Turbocef 500** | Check live price on website | [Read Guide](./products/turbocef-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/turbocef-500) |
 | 2026-12-28 | **Peridox** | Check live price on website | [Read Guide](./products/peridox.md) | [Order / View ↗](https://www.nrenterprisees.org/product/peridox) |
 | 2026-12-28 | **Nemox 500** | Check live price on website | [Read Guide](./products/nemox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/nemox-500-1765621294) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 | 2026-12-26 | **Fixim 400** | Check live price on website | [Read Guide](./products/fixim-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fixim-400) |
 | 2026-12-26 | **Exod 400** | Check live price on website | [Read Guide](./products/exod-400.md) | [Order / View ↗](https://www.nrenterprisees.org/product/exod-400) |
 | 2026-12-26 | **Azirox 500** | Check live price on website | [Read Guide](./products/azirox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/azirox-500) |
-| 2026-12-25 | **Optra 200** | Check live price on website | [Read Guide](./products/optra-200.md) | [Order / View ↗](https://www.nrenterprisees.org/product/optra-200) |
-| 2026-12-25 | **Fluclass 500** | Check live price on website | [Read Guide](./products/fluclass-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/fluclass-500) |
-| 2026-12-25 | **Enclave 625** | Check live price on website | [Read Guide](./products/enclave-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/enclave-625-1631001948) |
-| 2026-12-25 | **Dalacin C** | Check live price on website | [Read Guide](./products/dalacin-c.md) | [Order / View ↗](https://www.nrenterprisees.org/product/dalacin-c) |
-| 2026-12-25 | **Amcef 200** | Check live price on website | [Read Guide](./products/amcef-200.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amcef-200) |
 
 ---
 
-## Pillar Buying Guides & Blogs (8 live in `blogs/`)
+## Pillar Buying Guides & Blogs (9 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-29 | **Peridox: Uses, Key Information, Storage & Safety Guide in Nepal** | `peridox` | [Read Guide](./blogs/peridox.md) |
 | 2026-12-28 | **Fluclass 500: Uses, Key Information, Storage & Safety Guide in Nepal** | `fluclass 500` | [Read Guide](./blogs/fluclass-500.md) |
 | 2026-12-27 | **Lipitop 10: Uses, Key Information, Storage & Safety Guide in Nepal** | `lipitop 10` | [Read Guide](./blogs/lipitop-10.md) |
 | 2026-12-26 | **Lucast Plus: Uses, Key Information, Storage & Safety Guide in Nepal** | `lucast plus` | [Read Guide](./blogs/lucast-plus.md) |

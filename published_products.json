@@ -34,7 +34,12 @@
     "https://www.nrenterprisees.org/product/turbocef-500",
     "https://www.nrenterprisees.org/product/megapen-kids-tablet",
     "https://www.nrenterprisees.org/product/nemox-500-1765621294",
-    "https://www.nrenterprisees.org/product/amx-cv-625"
+    "https://www.nrenterprisees.org/product/amx-cv-625",
+    "https://www.nrenterprisees.org/product/aza-500",
+    "https://www.nrenterprisees.org/product/amcef-400-dt",
+    "https://www.nrenterprisees.org/product/brica-bm-100-ml",
+    "https://www.nrenterprisees.org/product/tusq-dx-100-ml",
+    "https://www.nrenterprisees.org/product/nowax-ear-drop"
   ],
   "history": [
     {
@@ -246,6 +251,36 @@
       "name": "Amx Cv 625",
       "file": "products/amx-cv-625.md",
       "url": "https://www.nrenterprisees.org/product/amx-cv-625"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Aza 500",
+      "file": "products/aza-500.md",
+      "url": "https://www.nrenterprisees.org/product/aza-500"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Amcef 400 Dt",
+      "file": "products/amcef-400-dt.md",
+      "url": "https://www.nrenterprisees.org/product/amcef-400-dt"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Brica Bm 100 Ml",
+      "file": "products/brica-bm-100-ml.md",
+      "url": "https://www.nrenterprisees.org/product/brica-bm-100-ml"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Tusq Dx 100 Ml",
+      "file": "products/tusq-dx-100-ml.md",
+      "url": "https://www.nrenterprisees.org/product/tusq-dx-100-ml"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Nowax Ear Drop",
+      "file": "products/nowax-ear-drop.md",
+      "url": "https://www.nrenterprisees.org/product/nowax-ear-drop"
     }
   ]
 }

@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (35 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (40 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-29 | **Tusq Dx 100 Ml** | Check live price on website | [Read Guide](./products/tusq-dx-100-ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/tusq-dx-100-ml) |
+| 2026-12-29 | **Nowax Ear Drop** | Check live price on website | [Read Guide](./products/nowax-ear-drop.md) | [View Product ↗](https://www.nrenterprisees.org/product/nowax-ear-drop) |
+| 2026-12-29 | **Brica Bm 100 Ml** | Check live price on website | [Read Guide](./products/brica-bm-100-ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/brica-bm-100-ml) |
+| 2026-12-29 | **Aza 500** | Check live price on website | [Read Guide](./products/aza-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/aza-500) |
+| 2026-12-29 | **Amcef 400 Dt** | Check live price on website | [Read Guide](./products/amcef-400-dt.md) | [View Product ↗](https://www.nrenterprisees.org/product/amcef-400-dt) |
 | 2026-12-28 | **Turbocef 500** | Check live price on website | [Read Guide](./products/turbocef-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/turbocef-500) |
 | 2026-12-28 | **Peridox** | Check live price on website | [Read Guide](./products/peridox.md) | [View Product ↗](https://www.nrenterprisees.org/product/peridox) |
 | 2026-12-28 | **Nemox 500** | Check live price on website | [Read Guide](./products/nemox-500.md) | [View Product ↗](https://www.nrenterprisees.org/product/nemox-500-1765621294) |
