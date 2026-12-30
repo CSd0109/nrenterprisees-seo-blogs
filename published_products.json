@@ -39,7 +39,12 @@
     "https://www.nrenterprisees.org/product/amcef-400-dt",
     "https://www.nrenterprisees.org/product/brica-bm-100-ml",
     "https://www.nrenterprisees.org/product/tusq-dx-100-ml",
-    "https://www.nrenterprisees.org/product/nowax-ear-drop"
+    "https://www.nrenterprisees.org/product/nowax-ear-drop",
+    "https://www.nrenterprisees.org/product/pyrimide",
+    "https://www.nrenterprisees.org/product/a-top-15gm",
+    "https://www.nrenterprisees.org/product/lysovit-200ml",
+    "https://www.nrenterprisees.org/product/vigoran-100ml",
+    "https://www.nrenterprisees.org/product/tussinol-100ml"
   ],
   "history": [
     {
@@ -281,6 +286,36 @@
       "name": "Nowax Ear Drop",
       "file": "products/nowax-ear-drop.md",
       "url": "https://www.nrenterprisees.org/product/nowax-ear-drop"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Pyrimide",
+      "file": "products/pyrimide.md",
+      "url": "https://www.nrenterprisees.org/product/pyrimide"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "A Top 15gm",
+      "file": "products/a-top-15gm.md",
+      "url": "https://www.nrenterprisees.org/product/a-top-15gm"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Lysovit 200ml",
+      "file": "products/lysovit-200ml.md",
+      "url": "https://www.nrenterprisees.org/product/lysovit-200ml"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Vigoran 100ml",
+      "file": "products/vigoran-100ml.md",
+      "url": "https://www.nrenterprisees.org/product/vigoran-100ml"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Tussinol 100ml",
+      "file": "products/tussinol-100ml.md",
+      "url": "https://www.nrenterprisees.org/product/tussinol-100ml"
     }
   ]
 }

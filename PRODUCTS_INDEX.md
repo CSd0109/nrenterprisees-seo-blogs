@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (40 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (45 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-30 | **Vigoran 100ml** | Check live price on website | [Read Guide](./products/vigoran-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/vigoran-100ml) |
+| 2026-12-30 | **Tussinol 100ml** | Check live price on website | [Read Guide](./products/tussinol-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/tussinol-100ml) |
+| 2026-12-30 | **Pyrimide** | Check live price on website | [Read Guide](./products/pyrimide.md) | [View Product ↗](https://www.nrenterprisees.org/product/pyrimide) |
+| 2026-12-30 | **Lysovit 200ml** | Check live price on website | [Read Guide](./products/lysovit-200ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/lysovit-200ml) |
+| 2026-12-30 | **A Top 15gm** | Check live price on website | [Read Guide](./products/a-top-15gm.md) | [View Product ↗](https://www.nrenterprisees.org/product/a-top-15gm) |
 | 2026-12-29 | **Tusq Dx 100 Ml** | Check live price on website | [Read Guide](./products/tusq-dx-100-ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/tusq-dx-100-ml) |
 | 2026-12-29 | **Nowax Ear Drop** | Check live price on website | [Read Guide](./products/nowax-ear-drop.md) | [View Product ↗](https://www.nrenterprisees.org/product/nowax-ear-drop) |
 | 2026-12-29 | **Brica Bm 100 Ml** | Check live price on website | [Read Guide](./products/brica-bm-100-ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/brica-bm-100-ml) |
