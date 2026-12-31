@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (45 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (50 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-31 | **Vasodryl Pediatric 50ml** | Check live price on website | [Read Guide](./products/vasodryl-pediatric-50ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml) |
+| 2026-12-31 | **Niko Paediatric Drops 15ml** | Check live price on website | [Read Guide](./products/niko-paediatric-drops-15ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml) |
+| 2026-12-31 | **Lomohist Paediatric 60ml** | Check live price on website | [Read Guide](./products/lomohist-paediatric-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/lomohist-paediatric-60ml) |
+| 2026-12-31 | **Kofcare Expectorant 100ml** | Check live price on website | [Read Guide](./products/kofcare-expectorant-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/kofcare-expectorant-100ml) |
+| 2026-12-31 | **Dabur Honitus Cough Remedy 100ml** | Check live price on website | [Read Guide](./products/dabur-honitus-cough-remedy-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/dabur-honitus-cough-remedy-100ml) |
 | 2026-12-30 | **Vigoran 100ml** | Check live price on website | [Read Guide](./products/vigoran-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/vigoran-100ml) |
 | 2026-12-30 | **Tussinol 100ml** | Check live price on website | [Read Guide](./products/tussinol-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/tussinol-100ml) |
 | 2026-12-30 | **Pyrimide** | Check live price on website | [Read Guide](./products/pyrimide.md) | [View Product ↗](https://www.nrenterprisees.org/product/pyrimide) |

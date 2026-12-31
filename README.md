@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (45 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-31 | **Vasodryl Pediatric 50ml** | Check live price on website | [Read Guide](./products/vasodryl-pediatric-50ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml) |
+| 2026-12-31 | **Niko Paediatric Drops 15ml** | Check live price on website | [Read Guide](./products/niko-paediatric-drops-15ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml) |
+| 2026-12-31 | **Lomohist Paediatric 60ml** | Check live price on website | [Read Guide](./products/lomohist-paediatric-60ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/lomohist-paediatric-60ml) |
+| 2026-12-31 | **Kofcare Expectorant 100ml** | Check live price on website | [Read Guide](./products/kofcare-expectorant-100ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/kofcare-expectorant-100ml) |
+| 2026-12-31 | **Dabur Honitus Cough Remedy 100ml** | Check live price on website | [Read Guide](./products/dabur-honitus-cough-remedy-100ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/dabur-honitus-cough-remedy-100ml) |
 | 2026-12-30 | **Vigoran 100ml** | Check live price on website | [Read Guide](./products/vigoran-100ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/vigoran-100ml) |
 | 2026-12-30 | **Tussinol 100ml** | Check live price on website | [Read Guide](./products/tussinol-100ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/tussinol-100ml) |
 | 2026-12-30 | **Pyrimide** | Check live price on website | [Read Guide](./products/pyrimide.md) | [Order / View ↗](https://www.nrenterprisees.org/product/pyrimide) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 | 2026-12-28 | **Nemox 500** | Check live price on website | [Read Guide](./products/nemox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/nemox-500-1765621294) |
 | 2026-12-28 | **Megapen Kids Tablet** | Check live price on website | [Read Guide](./products/megapen-kids-tablet.md) | [Order / View ↗](https://www.nrenterprisees.org/product/megapen-kids-tablet) |
 | 2026-12-28 | **Amx Cv 625** | Check live price on website | [Read Guide](./products/amx-cv-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amx-cv-625) |
-| 2026-12-27 | **Supramox 500** | Check live price on website | [Read Guide](./products/supramox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/supramox-500) |
-| 2026-12-27 | **Leflacin 500** | Check live price on website | [Read Guide](./products/leflacin-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/leflacin-500) |
-| 2026-12-27 | **Indclav 625** | Check live price on website | [Read Guide](./products/indclav-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/indclav-625) |
-| 2026-12-27 | **Hemak** | Check live price on website | [Read Guide](./products/hemak.md) | [Order / View ↗](https://www.nrenterprisees.org/product/hemak) |
-| 2026-12-27 | **Azitech 250** | Check live price on website | [Read Guide](./products/azitech-250.md) | [Order / View ↗](https://www.nrenterprisees.org/product/azitech-250) |
 
 ---
 
-## Pillar Buying Guides & Blogs (10 live in `blogs/`)
+## Pillar Buying Guides & Blogs (11 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-31 | **Enclave 625: Safety, Storage & Patient Information Guide (Nepal)** | `enclave 625` | [Read Guide](./blogs/enclave-625.md) |
 | 2026-12-30 | **Aryadine: Uses, Key Information, Storage & Safety Guide in Nepal** | `aryadine` | [Read Guide](./blogs/aryadine.md) |
 | 2026-12-29 | **Peridox: Uses, Key Information, Storage & Safety Guide in Nepal** | `peridox` | [Read Guide](./blogs/peridox.md) |
 | 2026-12-28 | **Fluclass 500: Uses, Key Information, Storage & Safety Guide in Nepal** | `fluclass 500` | [Read Guide](./blogs/fluclass-500.md) |

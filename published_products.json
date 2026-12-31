@@ -44,7 +44,12 @@
     "https://www.nrenterprisees.org/product/a-top-15gm",
     "https://www.nrenterprisees.org/product/lysovit-200ml",
     "https://www.nrenterprisees.org/product/vigoran-100ml",
-    "https://www.nrenterprisees.org/product/tussinol-100ml"
+    "https://www.nrenterprisees.org/product/tussinol-100ml",
+    "https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml",
+    "https://www.nrenterprisees.org/product/kofcare-expectorant-100ml",
+    "https://www.nrenterprisees.org/product/dabur-honitus-cough-remedy-100ml",
+    "https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml",
+    "https://www.nrenterprisees.org/product/lomohist-paediatric-60ml"
   ],
   "history": [
     {
@@ -316,6 +321,36 @@
       "name": "Tussinol 100ml",
       "file": "products/tussinol-100ml.md",
       "url": "https://www.nrenterprisees.org/product/tussinol-100ml"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Niko Paediatric Drops 15ml",
+      "file": "products/niko-paediatric-drops-15ml.md",
+      "url": "https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Kofcare Expectorant 100ml",
+      "file": "products/kofcare-expectorant-100ml.md",
+      "url": "https://www.nrenterprisees.org/product/kofcare-expectorant-100ml"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Dabur Honitus Cough Remedy 100ml",
+      "file": "products/dabur-honitus-cough-remedy-100ml.md",
+      "url": "https://www.nrenterprisees.org/product/dabur-honitus-cough-remedy-100ml"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Vasodryl Pediatric 50ml",
+      "file": "products/vasodryl-pediatric-50ml.md",
+      "url": "https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Lomohist Paediatric 60ml",
+      "file": "products/lomohist-paediatric-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/lomohist-paediatric-60ml"
     }
   ]
 }
