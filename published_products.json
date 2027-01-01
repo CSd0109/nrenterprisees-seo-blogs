@@ -49,7 +49,12 @@
     "https://www.nrenterprisees.org/product/kofcare-expectorant-100ml",
     "https://www.nrenterprisees.org/product/dabur-honitus-cough-remedy-100ml",
     "https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml",
-    "https://www.nrenterprisees.org/product/lomohist-paediatric-60ml"
+    "https://www.nrenterprisees.org/product/lomohist-paediatric-60ml",
+    "https://www.nrenterprisees.org/product/brica-bm-paediatric-syrup-60ml",
+    "https://www.nrenterprisees.org/product/ctz-30ml",
+    "https://www.nrenterprisees.org/product/meftal-p-60ml",
+    "https://www.nrenterprisees.org/product/febrex-plus-60ml",
+    "https://www.nrenterprisees.org/product/cyclopam-drops-10ml"
   ],
   "history": [
     {
@@ -351,6 +356,36 @@
       "name": "Lomohist Paediatric 60ml",
       "file": "products/lomohist-paediatric-60ml.md",
       "url": "https://www.nrenterprisees.org/product/lomohist-paediatric-60ml"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Brica Bm Paediatric Syrup 60ml",
+      "file": "products/brica-bm-paediatric-syrup-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/brica-bm-paediatric-syrup-60ml"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Ctz 30ml",
+      "file": "products/ctz-30ml.md",
+      "url": "https://www.nrenterprisees.org/product/ctz-30ml"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Meftal P 60ml",
+      "file": "products/meftal-p-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/meftal-p-60ml"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Febrex Plus 60ml",
+      "file": "products/febrex-plus-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/febrex-plus-60ml"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Cyclopam Drops 10ml",
+      "file": "products/cyclopam-drops-10ml.md",
+      "url": "https://www.nrenterprisees.org/product/cyclopam-drops-10ml"
     }
   ]
 }

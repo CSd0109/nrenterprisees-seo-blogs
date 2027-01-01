@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (50 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (55 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2027-01-01 | **Meftal P 60ml** | Check live price on website | [Read Guide](./products/meftal-p-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/meftal-p-60ml) |
+| 2027-01-01 | **Febrex Plus 60ml** | Check live price on website | [Read Guide](./products/febrex-plus-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/febrex-plus-60ml) |
+| 2027-01-01 | **Cyclopam Drops 10ml** | Check live price on website | [Read Guide](./products/cyclopam-drops-10ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/cyclopam-drops-10ml) |
+| 2027-01-01 | **Ctz 30ml** | Check live price on website | [Read Guide](./products/ctz-30ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/ctz-30ml) |
+| 2027-01-01 | **Brica Bm Paediatric Syrup 60ml** | Check live price on website | [Read Guide](./products/brica-bm-paediatric-syrup-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/brica-bm-paediatric-syrup-60ml) |
 | 2026-12-31 | **Vasodryl Pediatric 50ml** | Check live price on website | [Read Guide](./products/vasodryl-pediatric-50ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml) |
 | 2026-12-31 | **Niko Paediatric Drops 15ml** | Check live price on website | [Read Guide](./products/niko-paediatric-drops-15ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml) |
 | 2026-12-31 | **Lomohist Paediatric 60ml** | Check live price on website | [Read Guide](./products/lomohist-paediatric-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/lomohist-paediatric-60ml) |

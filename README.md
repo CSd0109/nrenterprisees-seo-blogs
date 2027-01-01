@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 
 ---
 
-## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-01 | **Meftal P 60ml** | Check live price on website | [Read Guide](./products/meftal-p-60ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/meftal-p-60ml) |
+| 2027-01-01 | **Febrex Plus 60ml** | Check live price on website | [Read Guide](./products/febrex-plus-60ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/febrex-plus-60ml) |
+| 2027-01-01 | **Cyclopam Drops 10ml** | Check live price on website | [Read Guide](./products/cyclopam-drops-10ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/cyclopam-drops-10ml) |
+| 2027-01-01 | **Ctz 30ml** | Check live price on website | [Read Guide](./products/ctz-30ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/ctz-30ml) |
+| 2027-01-01 | **Brica Bm Paediatric Syrup 60ml** | Check live price on website | [Read Guide](./products/brica-bm-paediatric-syrup-60ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/brica-bm-paediatric-syrup-60ml) |
 | 2026-12-31 | **Vasodryl Pediatric 50ml** | Check live price on website | [Read Guide](./products/vasodryl-pediatric-50ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/vasodryl-pediatric-50ml) |
 | 2026-12-31 | **Niko Paediatric Drops 15ml** | Check live price on website | [Read Guide](./products/niko-paediatric-drops-15ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/niko-paediatric-drops-15ml) |
 | 2026-12-31 | **Lomohist Paediatric 60ml** | Check live price on website | [Read Guide](./products/lomohist-paediatric-60ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/lomohist-paediatric-60ml) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **N.R. Enterprises** 
 | 2026-12-29 | **Brica Bm 100 Ml** | Check live price on website | [Read Guide](./products/brica-bm-100-ml.md) | [Order / View ↗](https://www.nrenterprisees.org/product/brica-bm-100-ml) |
 | 2026-12-29 | **Aza 500** | Check live price on website | [Read Guide](./products/aza-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/aza-500) |
 | 2026-12-29 | **Amcef 400 Dt** | Check live price on website | [Read Guide](./products/amcef-400-dt.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amcef-400-dt) |
-| 2026-12-28 | **Turbocef 500** | Check live price on website | [Read Guide](./products/turbocef-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/turbocef-500) |
-| 2026-12-28 | **Peridox** | Check live price on website | [Read Guide](./products/peridox.md) | [Order / View ↗](https://www.nrenterprisees.org/product/peridox) |
-| 2026-12-28 | **Nemox 500** | Check live price on website | [Read Guide](./products/nemox-500.md) | [Order / View ↗](https://www.nrenterprisees.org/product/nemox-500-1765621294) |
-| 2026-12-28 | **Megapen Kids Tablet** | Check live price on website | [Read Guide](./products/megapen-kids-tablet.md) | [Order / View ↗](https://www.nrenterprisees.org/product/megapen-kids-tablet) |
-| 2026-12-28 | **Amx Cv 625** | Check live price on website | [Read Guide](./products/amx-cv-625.md) | [Order / View ↗](https://www.nrenterprisees.org/product/amx-cv-625) |
 
 ---
 
-## Pillar Buying Guides & Blogs (11 live in `blogs/`)
+## Pillar Buying Guides & Blogs (12 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-01 | **Delta Gel: Safety, Storage & Patient Information Guide (Nepal)** | `delta gel` | [Read Guide](./blogs/delta-gel.md) |
 | 2026-12-31 | **Enclave 625: Safety, Storage & Patient Information Guide (Nepal)** | `enclave 625` | [Read Guide](./blogs/enclave-625.md) |
 | 2026-12-30 | **Aryadine: Uses, Key Information, Storage & Safety Guide in Nepal** | `aryadine` | [Read Guide](./blogs/aryadine.md) |
 | 2026-12-29 | **Peridox: Uses, Key Information, Storage & Safety Guide in Nepal** | `peridox` | [Read Guide](./blogs/peridox.md) |
