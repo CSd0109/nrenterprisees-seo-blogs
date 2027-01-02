@@ -54,7 +54,12 @@
     "https://www.nrenterprisees.org/product/ctz-30ml",
     "https://www.nrenterprisees.org/product/meftal-p-60ml",
     "https://www.nrenterprisees.org/product/febrex-plus-60ml",
-    "https://www.nrenterprisees.org/product/cyclopam-drops-10ml"
+    "https://www.nrenterprisees.org/product/cyclopam-drops-10ml",
+    "https://www.nrenterprisees.org/product/cyclopam-30ml",
+    "https://www.nrenterprisees.org/product/livoluk-200ml",
+    "https://www.nrenterprisees.org/product/livoluk-100ml",
+    "https://www.nrenterprisees.org/product/sinex-syrup-60ml",
+    "https://www.nrenterprisees.org/product/de-cold-syrup-60ml"
   ],
   "history": [
     {
@@ -386,6 +391,36 @@
       "name": "Cyclopam Drops 10ml",
       "file": "products/cyclopam-drops-10ml.md",
       "url": "https://www.nrenterprisees.org/product/cyclopam-drops-10ml"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Cyclopam 30ml",
+      "file": "products/cyclopam-30ml.md",
+      "url": "https://www.nrenterprisees.org/product/cyclopam-30ml"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Livoluk 200ml",
+      "file": "products/livoluk-200ml.md",
+      "url": "https://www.nrenterprisees.org/product/livoluk-200ml"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Livoluk 100ml",
+      "file": "products/livoluk-100ml.md",
+      "url": "https://www.nrenterprisees.org/product/livoluk-100ml"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Sinex Syrup 60ml",
+      "file": "products/sinex-syrup-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/sinex-syrup-60ml"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "De Cold Syrup 60ml",
+      "file": "products/de-cold-syrup-60ml.md",
+      "url": "https://www.nrenterprisees.org/product/de-cold-syrup-60ml"
     }
   ]
 }

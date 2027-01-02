@@ -1,9 +1,14 @@
-# N.R. Enterprises — Complete SEO Product Guides Index (55 Products)
+# N.R. Enterprises — Complete SEO Product Guides Index (60 Products)
 
 Official Store: **[https://www.nrenterprisees.org/](https://www.nrenterprisees.org/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2027-01-02 | **Sinex Syrup 60ml** | Check live price on website | [Read Guide](./products/sinex-syrup-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/sinex-syrup-60ml) |
+| 2027-01-02 | **Livoluk 200ml** | Check live price on website | [Read Guide](./products/livoluk-200ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/livoluk-200ml) |
+| 2027-01-02 | **Livoluk 100ml** | Check live price on website | [Read Guide](./products/livoluk-100ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/livoluk-100ml) |
+| 2027-01-02 | **De Cold Syrup 60ml** | Check live price on website | [Read Guide](./products/de-cold-syrup-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/de-cold-syrup-60ml) |
+| 2027-01-02 | **Cyclopam 30ml** | Check live price on website | [Read Guide](./products/cyclopam-30ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/cyclopam-30ml) |
 | 2027-01-01 | **Meftal P 60ml** | Check live price on website | [Read Guide](./products/meftal-p-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/meftal-p-60ml) |
 | 2027-01-01 | **Febrex Plus 60ml** | Check live price on website | [Read Guide](./products/febrex-plus-60ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/febrex-plus-60ml) |
 | 2027-01-01 | **Cyclopam Drops 10ml** | Check live price on website | [Read Guide](./products/cyclopam-drops-10ml.md) | [View Product ↗](https://www.nrenterprisees.org/product/cyclopam-drops-10ml) |
